@@ -1,66 +1,119 @@
-# Hi, I'm Daniela 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A5F,100:7F5AF0&height=190&section=header&text=Hi,%20I'm%20Daniela&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=60&descSize=18" alt="Header" />
+</p>
 
-**Full-Stack Developer**
+<p align="center">
+  <a href="https://github.com/DanielaMoraDev">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=7F5AF0&center=true&vCenter=true&width=620&lines=Building+banking+software+end+to+end;Angular+%C2%B7+.NET+%C2%B7+Java;Designing+AI+agents+with+Claude+Code+and+Kiro;Quality+from+the+very+first+commit" alt="Typing SVG" />
+  </a>
+</p>
 
-I am a Software Engineer with two years of experience building and maintaining software for the financial sector. Most of my work involves retail and corporate banking products, where I take each requirement from the initial analysis through development, testing and delivery.
+<p align="center">
+  <a href="https://www.linkedin.com/in/daniela-mora-osorio-064b26306"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=DanielaMoraDev&style=for-the-badge&color=7F5AF0&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-I enjoy frontend work the most, and I am especially interested in web automation and in bringing artificial intelligence into real development workflows.
+---
 
-## 🛠️ What I work with
+## 👩‍💻 About me
 
-- **Frontend:** Angular, TypeScript, JavaScript and React
-- **Backend:** C#, .NET 8 and ASP.NET Core with LINQ, as well as Java and Spring Boot
-- **Data:** SQL Server, PostgreSQL and Oracle (PL/SQL)
-- **Architecture:** Clean Architecture, CQRS, microservices, API Gateway and RabbitMQ
-- **Quality:** unit testing with NUnit and JUnit, Postman and SonarQube
-- **AI:** agents and skills for Claude Code and Kiro
+I'm a Software Engineer who builds and maintains software for the financial sector. I like owning a feature from start to finish: understanding the problem, writing the code, testing it properly and seeing it run in production.
 
-## 🚀 Featured project
+- 🎨 Frontend is where I feel most at home, but I'm comfortable across the whole stack.
+- 🏦 For the past two years I've worked on retail and corporate banking products, both web and mobile.
+- 🤖 I design AI agents that take repetitive work off my team's plate, such as incident analysis and test planning.
+- 🧪 I care about quality early: unit tests, clear acceptance criteria and documentation people actually read.
+- 🌱 Currently exploring Spec-Driven Development, MCP and multi-agent orchestration.
 
-**WAX: 3D printing e-commerce platform**
-A full-stack platform with AI-assisted product customization. The API is built in C# and ASP.NET Core as a modular monolith following Clean Architecture and CQRS, with PostgreSQL, RabbitMQ and Stripe. The frontend is built in React.
+## 🚀 Featured work
 
-## 💻 Tech stack
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 WAX</h3>
+      <p>E-commerce platform for a 3D printing business, where customers personalize their products with the help of AI.</p>
+      <p>
+        <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" />
+        <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" />
+      </p>
+      <p><sub>Modular monolith · Clean Architecture · CQRS</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 AI agents for QA and support</h3>
+      <p>Agents and skills for Claude Code and Kiro that help analyze incidents and draft test plans, cutting the time those tasks take by about 30%.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+        <img src="https://img.shields.io/badge/Kiro-7F5AF0?style=flat-square" />
+        <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" />
+      </p>
+      <p><sub>Internal tooling · Agent design</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📄 Test evidence generator</h3>
+      <p>Desktop app that turns test plan results into a ready-to-share evidence document, so nobody has to assemble it by hand.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=FFDD54" />
+        <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
+        <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+      </p>
+      <p><sub>Automation · Desktop app</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏆 Employee loyalty app</h3>
+      <p>Full-stack application for an internal employee loyalty program, with documented REST APIs behind an API Gateway.</p>
+      <p>
+        <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+        <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" />
+      </p>
+      <p><sub>Clean Architecture · API Gateway</sub></p>
+    </td>
+  </tr>
+</table>
 
-**Languages**
+## 🛠️ Tech stack
 
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+<p align="center"><b>Frontend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=angular,react,ts,js,html,css&perline=10" alt="Frontend" />
+</p>
 
-**Frameworks**
+<p align="center"><b>Backend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,nodejs,python&perline=10" alt="Backend" />
+</p>
 
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+<p align="center"><b>Data and messaging</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,rabbitmq&perline=10" alt="Data" />
+  <br />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Oracle_PL/SQL-F80000?style=flat-square&logo=oracle&logoColor=white" />
+</p>
 
-**Databases**
-
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/Rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD)
+<p align="center"><b>DevOps and tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,bitbucket,azure,docker,postman,idea,vscode&perline=10" alt="Tools" />
+</p>
 
 ## 📊 GitHub stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=DanielaMoraDev&theme=dark&hide_border=true&include_all_commits=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DanielaMoraDev&theme=dark&hide_border=true&layout=compact)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DanielaMoraDev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielaMoraDev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
-## 📫 Let's connect
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=DanielaMoraDev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniela-mora-osorio-064b26306)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:1F3A5F&height=110&section=footer" alt="Footer" />
+</p>
